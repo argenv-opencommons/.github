@@ -13,3 +13,4 @@ particular).
 |---|---|
 | 2026-09-11 | [Discovering the Existing argenv Repo](./2026-09-11%20—%20Discovering%20the%20Existing%20argenv%20Repo.md) |
 | 2026-09-18 | [CI and Release Automation, Merged](./2026-09-18%20—%20CI%20and%20Release%20Automation%2C%20Merged.md) |
+| 2026-09-18 | [Profile Badges, Pages, and Dependabot Cross-Reference](./2026-09-18%2015-30%20—%20Profile%20Badges%2C%20Pages%2C%20and%20Dependabot%20Cross-Reference.md) |
