@@ -21,8 +21,6 @@ Far more built out than the doc suggested:
 - Six dedicated test files: declaration rules, linting, document
   round-tripping, schema generation, and the full scenario walkthrough
   the README describes as the spec itself.
-- Dual `MIT OR Apache-2.0` licensing — already correct for a
-  general-purpose crate meant for external consumption.
 - Three working CI jobs already, one genuinely clever: a conformance
   job validating the emitted JSON Schema against an independent Python
   `jsonschema` engine, specifically so the schema is checked by
