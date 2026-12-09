@@ -4,7 +4,7 @@
 
 Added the same badge row from `argenv`'s own README to this repo's
 `profile/README.md` (the org's public GitHub profile page) — CI,
-crates.io, docs.rs, license, and a new "contract API — live" badge.
+crates.io, docs.rs, and a new "contract API — live" badge.
 Purely a profile-page change; no project-local implementation detail
 here, that lives in `argenv`'s own `brainstorms/` folder as usual.
 
